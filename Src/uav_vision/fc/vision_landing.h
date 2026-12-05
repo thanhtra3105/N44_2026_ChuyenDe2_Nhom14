@@ -30,7 +30,7 @@ typedef struct {
 #define VISION_TX_DELAY_MS       3u       /* trễ truyền UART 30B @ 115200 bps (~2.6ms) */
 #define VISION_LOST_TIMEOUT_MS   800u     /* thời gian tối đa duy trì dự đoán khi mất marker */
 
-#define VISION_Q_ACCEL           2.8f     /* giống KalmanGPS_Init */
+#define VISION_Q_ACCEL           2.8f     
 #define VISION_Q_BIAS            0.001f
 
 #define VISION_MAX_VEL_XY        1.0f     /* m/s (giới hạn tốc độ tiếp cận marker) */
